@@ -71,8 +71,7 @@ Sample Input
 
 Sample Output
 
-![image](https://github.com/prathyushakotrike1103/HouseHoldInformation/assets/63363471/16187b36-f208-46c0-a3bc-2b73bb2f85bc)
-
+![image](https://github.com/prathyushakotrike1103/HouseholdInfoMaven/assets/63363471/8955253a-5a19-4259-b6fa-3ef0242cfc5d)
  
 
 
