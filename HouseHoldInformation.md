@@ -75,4 +75,4 @@ Sample Output
  
 
 
-![image](https://github.com/prathyushakotrike1103/HouseHoldInformation/assets/63363471/be1df776-16c8-4fa5-a0ce-35d99a66d75a)
+![image](https://github.com/prathyushakotrike1103/HouseholdInfoMaven/assets/63363471/1584debe-a8fe-4bbe-8519-bce34e159add)
